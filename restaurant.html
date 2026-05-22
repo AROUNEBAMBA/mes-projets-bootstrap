@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Gourmet - Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    .hero-restaurant {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover; background-position: center; color: white;
+    }
+    .card-img-top { height: 220px; object-fit: cover; }
+    footer { background-color: #1a1a1a; }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#">Le Gourmet</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navRestaurant">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navRestaurant">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Héros -->
+  <section id="home" class="hero-restaurant text-center py-5 my-5">
+    <div class="container py-5">
+      <h1 class="display-3 fw-bold mb-3">Bienvenue chez Le Gourmet</h1>
+      <p class="lead mb-4">Une expérience culinaire raffinée et authentique</p>
+      <a href="#menu" class="btn btn-warning btn-lg px-4 py-2 fw-semibold">Découvrir le Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu (Grille) -->
+  <section id="menu" class="container my-5">
+    <h2 class="text-center mb-4 fw-bold">Notre Carte</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Pizza">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Pizza Artisanale</h5>
+            <p class="card-text text-muted">Pâte maison, sauce tomate San Marzano, mozzarella di bufala et basilic frais.</p>
+            <span class="badge bg-success fs-6">12,50 €</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Pâtes">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Tagliatelles à la Truffe</h5>
+            <p class="card-text text-muted">Pâtes fraîches, crème de truffe noire, parmesan 24 mois et noix torréfiées.</p>
+            <span class="badge bg-success fs-6">18,00 €</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Salade">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Salade Méditerranéenne</h5>
+            <p class="card-text text-muted">Mesclun, tomates cerises, olives kalamata, feta et vinaigrette au citron.</p>
+            <span class="badge bg-success fs-6">9,90 €</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À Propos (2 colonnes) -->
+  <section id="about" class="bg-light py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-3 shadow" alt="Intérieur du restaurant">
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">À Propos de Nous</h2>
+          <p class="lead">Fondé en 2010, Le Gourmet célèbre l'art de la gastronomie franco-italienne. Nos chefs privilégient les produits locaux et de saison.</p>
+          <p class="text-muted">Que ce soit pour un dîner en amoureux, un repas entre amis ou une célébration familiale, notre équipe vous accueille dans un cadre chaleureux et élégant, où chaque plat raconte une histoire.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <h2 class="text-center mb-4 fw-bold">Contactez-Nous</h2>
+        <form class="p-4 border rounded shadow-sm bg-white">
+          <div class="mb-3">
+            <label for="restName" class="form-label">Nom complet</label>
+            <input type="text" class="form-control" id="restName" placeholder="Votre nom" required>
+          </div>
+          <div class="mb-3">
+            <label for="restEmail" class="form-label">Adresse e-mail</label>
+            <input type="email" class="form-control" id="restEmail" placeholder="nom@exemple.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="restMsg" class="form-label">Message</label>
+            <textarea class="form-control" id="restMsg" rows="4" placeholder="Votre demande ou réservation..." required></textarea>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary btn-lg">Envoyer</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="text-white py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-2">&copy; 2026 Le Gourmet. Tous droits réservés.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white fs-4"><i class="bi bi-twitter-x"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
